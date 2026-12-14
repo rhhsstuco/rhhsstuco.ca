@@ -101,7 +101,7 @@
     <CarouselModal imageURLs={memberImageUrls} bind:selectedImageIndex={selectedImageIndex}/>
 
 	<section class="constitution">
-		<h2><a href="https://docs.google.com/document/d/e/2PACX-1vQb_xmB3PHRb04KgONGDNKJXQOYpmS1fTwMoTvlSS90-4ShiNTttbWVlKm2sBjT2J5xZUsb7_zMjUEy/pub" target="_blank" rel="noopener noreferrer">Constitution</a></h2>
+		<h2><a href="https://docs.google.com/document/d/e/2PACX-1vRk26X_M4r7xbzRGaaGgZmiVFFgadA0O2tRZ0rYHFKIgaWvRpkG280GNaJzNMMP4HFqFUWbMzT0nBXM/pub" target="_blank" rel="noopener noreferrer">Constitution</a></h2>
 	</section>
 </main>
 
