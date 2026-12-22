@@ -1,0 +1,14 @@
+import"./BHquLsZ8.js";import{C as e,D as t,E as n,F as r,H as i,O as a,b as o,ct as s,f as c,ft as l,i as u,lt as d,n as f,p,q as m,rt as h,tt as g,x as _}from"./JN3eCyjz.js";var v=a(`<div class="confetti svelte-rtt661"></div>`),y=a(`<div></div>`),b=function(a,b){d(b,!0);let x=u(b,`size`,3,10),S=u(b,`x`,19,()=>[-.5,.5]),C=u(b,`y`,19,()=>[.25,1]),w=u(b,`duration`,3,2e3),T=u(b,`infinite`,3,!1),E=u(b,`delay`,19,()=>[0,50]),D=u(b,`colorRange`,19,()=>[0,360]),O=u(b,`colorArray`,19,()=>[]),k=u(b,`amount`,3,50),A=u(b,`iterationCount`,3,1),j=u(b,`fallDistance`,3,`100px`),M=u(b,`rounded`,3,!1),N=u(b,`cone`,3,!1),P=u(b,`noGravity`,3,!1),F=u(b,`xSpread`,3,.15),I=u(b,`destroyOnComplete`,3,!0),L=u(b,`disableForReducedMotion`,3,!1),R=h(!1);f(()=>{I()&&!T()&&typeof A()!=`string`&&setTimeout(()=>g(R,!0),(w()+E()[1])*A())});function z(e,t){return Math.random()*(t-e)+e}function B(){return O().length?O()[Math.round(Math.random()*(O().length-1))]:`hsl(${Math.round(z(D()[0],D()[1]))}, 75%, 50%)`}var V=t(),H=m(V),U=e=>{var t=y();let r;o(t,21,()=>({length:k()}),_,(e,t)=>{var r=v();i((e,t,n,i,a,o,s,l,u,d,f)=>c(r,`
+        --color: ${e??``};
+        --skew: ${t??``}deg,${n??``}deg;
+        --rotation-xyz: ${i??``}, ${a??``}, ${o??``};
+        --rotation-deg: ${s??``}deg;
+        --translate-y-multiplier: ${l??``};
+        --translate-x-multiplier: ${u??``};
+        --scale: ${d??``};
+        --transition-delay: ${f??``}ms;
+        --transition-duration: ${T()?`calc(${w()}ms * var(--scale))`:`${w()}ms`};`),[()=>B(),()=>z(-45,45),()=>z(-45,45),()=>z(-10,10),()=>z(-10,10),()=>z(-10,10),()=>z(0,360),()=>z(C()[0],C()[1]),()=>z(S()[0],S()[1]),()=>.1*z(2,10),()=>z(E()[0],E()[1])]),n(e,r)}),l(t),i(()=>{r=p(t,1,`confetti-holder svelte-rtt661`,null,r,{rounded:M(),cone:N(),"no-gravity":P(),"reduced-motion":L()}),c(t,`
+    --fall-distance: ${j()??``};
+    --size: ${x()??``}px;
+    --x-spread: ${1-F()};
+    --transition-iteration-count: ${(T()?`infinite`:A())??``};`)}),n(e,t)};e(H,e=>{r(R)||e(U)}),n(a,V),s()};export{b as t};
