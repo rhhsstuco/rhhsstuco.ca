@@ -1,9 +1,13 @@
-name: deploy-daily
+name: deploy loop
 
 on:
   schedule:
-    - cron: '7/10 * * * *'
-  workflow_dispatch: 
+    - cron: '7-59/10 * * * *'  # :07, :17, :27, :37, :47, :57
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-loop
+  cancel-in-progress: false
 
 jobs:
   deploy:
@@ -37,7 +41,8 @@ jobs:
       - name: Deploy to GitHub Pages
         run: |
           git config --global user.name "github-actions[bot]"
-          git config --global user.email "github-actions[bot]@users.noreply.github.io"
-          npm run deploy
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git remote set-url origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${{ github.repository }}.git"
+          npx gh-pages -d build --nojekyll
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
