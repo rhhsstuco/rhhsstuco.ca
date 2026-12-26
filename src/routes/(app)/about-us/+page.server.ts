@@ -8,9 +8,9 @@ export const load: PageServerLoad = async () => {
 	return {
 		members: <StucoMember[]> [
 			{
-				name: "Shawn Xiao",
+				name: "Shawn (Minghe) Xiao",
 				position: "President",
-				imageURL: images["shawn-xiao"],
+				imageURL: images["shawn-minghe-xiao"],
 			},
 			{
 				name: "Jee-Hoo Park",
