@@ -13,30 +13,30 @@
 		"postinstall": "patch-package"
 	},
 	"devDependencies": {
-		"@sveltejs/adapter-static": "^3.0.10",
-		"@sveltejs/kit": "^2.49.2",
-		"@sveltejs/vite-plugin-svelte": "^7.0.0",
-		"@types/node": "^26.1.2",
-		"dotenv": "^18.0.7",
+		"@sveltejs/adapter-static": "^4.0.2",
+		"@sveltejs/kit": "^3.7.0",
+		"@sveltejs/vite-plugin-svelte": "^7.4.0",
+		"@types/node": "^26.6.12",
+		"dotenv": "^18.0.10",
 		"gh-pages": "^6.3.0",
-		"googleapis": "^185.0.0",
-		"inquirer": "^14.0.1",
+		"googleapis": "^191.0.0",
+		"inquirer": "^16.0.3",
 		"patch-package": "^8.0.1",
 		"postinstall-postinstall": "^2.1.0",
-		"sass": "^1.97.0",
+		"sass": "^1.109.0",
 		"supports-color": "^11.0.0",
-		"svelte": "^5.46.0",
-		"svelte-check": "^4.3.4",
-		"ts-node": "^10.9.1",
-		"tslib": "^2.6.2",
-		"vite": "^8.0.3",
-		"vite-imagetools": "^10.0.1"
+		"svelte": "^5.63.0",
+		"svelte-check": "^4.8.2",
+		"ts-node": "^10.9.2",
+		"tslib": "^2.9.1",
+		"vite": "^8.4.6",
+		"vite-imagetools": "^12.0.2"
 	},
 	"type": "module",
 	"dependencies": {
-		"remixicon": "^4.7.0",
+		"remixicon": "^4.9.1",
 		"svelte-confetti": "^2.3.2",
-		"swiper": "^14.0.7"
+		"swiper": "^14.5.0"
 	},
 	"allowScripts": {
 		"sharp@0.35.3": true,
@@ -45,6 +45,6 @@
 	},
 	"overrides": {
 		"cookie": "^0.7.2",
-        "picomatch": "^4.0.7"
+		"picomatch": "^4.0.7"
 	}
 }
