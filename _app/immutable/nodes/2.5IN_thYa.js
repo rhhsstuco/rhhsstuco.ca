@@ -1,0 +1,1 @@
+import"../chunks/BHquLsZ8.js";import{E as e,K as t,O as n,X as r,ft as i,pt as a,q as o,v as s}from"../chunks/JN3eCyjz.js";import{t as c}from"../chunks/th-hzlQA.js";var l=n(`<header class="svelte-1v2axqk"><!></header> <!>`,1);function u(n,u){var d=l(),f=o(d),p=t(f);c(p,{}),i(f);var m=r(f,2);s(m,()=>u.children??a),e(n,d)}export{u as component};
